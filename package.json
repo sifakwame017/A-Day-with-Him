@@ -1,0 +1,15 @@
+{
+  "name": "a-day-with-him-registration",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Registration backend and frontend for A Day with Him.",
+  "main": "server.js",
+  "scripts": {
+    "check": "node --check server.js && node --check src/registrations.js",
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,12 @@
+node_modules/
+.env
+data/
+*.log
+mobile-home*.png
+*countdown.png
+*compact-june.png
+*logo-orange.png
+form-questions*.png
+registration-centered*.png
+a-day-with-him-deployment.zip
+.DS_Store
